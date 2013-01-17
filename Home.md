@@ -1,7 +1,41 @@
-Installing from the github repo:
+## Flexget Installation
 
-* First, install git.
-* Next, clone our repo: `git clone git://github.com/Flexget/Flexget.git flexget`
-* Move into the directory you just cloned to: `cd flexget`
-* Install FlexGet in a virtualenviroment there: `python bootstrap.py`
-* Now, you can run FlexGet from that virtualenv: `bin/flexget`
+ * Requires '''Python 2.6 - 2.7''' and git client
+ * This where we develop
+
+To checkout use command:
+
+`git clone https://github.com/Flexget/Flexget.git ~/flexget-dev`
+
+(You can use whatever you like in place of ~/flexget-dev)
+
+After checkout is complete, you need to initialize the environment.
+
+Make sure the python command uses python 2.6 - 2.7. On some systems this may be eg. python2.7 or python27.
+
+`python -V`
+
+If you're running 2.6 - 2.7, continue with:
+
+`
+cd ~/flexget-dev/
+python bootstrap.py
+`
+
+Once bootstrap is completed you'll have !FlexGet installed in a virtualenv.
+
+You can execute FlexGet via:
+
+`
+~/flexget-dev/bin/flexget
+`
+
+Experimental webui can be launched via:
+
+`
+~/flexget-dev/bin/flexget-webui
+`
+
+## Become a contributor
+
+If you're interested improving !FlexGet or maintaining (new) plugins, please read [our contribute page](http://flexget.com/wiki/Contribute)
