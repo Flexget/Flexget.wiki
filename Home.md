@@ -38,4 +38,4 @@ Experimental webui can be launched via:
 
 ## Become a contributor
 
-If you're interested improving !FlexGet or maintaining (new) plugins, please read [our contribute page](http://flexget.com/wiki/Contribute)
+If you're interested improving FlexGet or maintaining (new) plugins, please read [our contribute page](http://flexget.com/wiki/Contribute)
