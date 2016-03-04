@@ -10,3 +10,8 @@
     - [ ] Back to series button, basic header in the episodes page, so ppl at least know what show they are looking at.
     - [ ] Pagination on the episodes page
 - [ ] Movie Section
+- [ ] Refactor/Code Quality
+    - [ ] Component based routes
+    - [ ] Break up plugins into smaller components
+    - [ ] Fix any linting errors
+    - [ ] Testing
