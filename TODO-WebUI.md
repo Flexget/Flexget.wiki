@@ -15,4 +15,5 @@
     - [x] Component based routes
     - [x] Break up plugins into smaller components
     - [ ] Fix any linting errors
+    - [ ] Redux possibly
     - [ ] Testing
