@@ -12,7 +12,7 @@
     - [x] Pagination on the episodes page
 - [ ] Movie Section
 - [ ] Refactor/Code Quality
-    - [ ] Component based routes
+    - [x] Component based routes
     - [ ] Break up plugins into smaller components
     - [ ] Fix any linting errors
     - [ ] Testing
