@@ -13,6 +13,6 @@
 - [ ] Movie Section
 - [ ] Refactor/Code Quality
     - [x] Component based routes
-    - [ ] Break up plugins into smaller components
+    - [x] Break up plugins into smaller components
     - [ ] Fix any linting errors
     - [ ] Testing
