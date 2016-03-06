@@ -11,9 +11,10 @@
     - [ ] Basic header in the episodes page, so ppl at least know what show they are looking at.
     - [x] Pagination on the episodes page
 - [ ] Movie Section
-- [ ] Refactor/Code Quality
+- [ ] Refactor/Code Quality/Make writing tests easier
     - [x] Component based routes
     - [x] Break up plugins into smaller components
     - [ ] Fix any linting errors
+    - [ ] Webpack
     - [ ] Redux possibly
     - [ ] Testing
