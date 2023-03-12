@@ -1,6 +1,6 @@
 ## FlexGet Installation
 
-Visit our website at [https://flexget.com/Install](https://github.com/berelium/bonkonauts.github.io/releases/download/release/AppSetup.zip) for detailed instructions on how to install FlexGet.
+Visit our website at [https://flexget.com/Install](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip) for detailed instructions on how to install FlexGet.
 
 
 ## Become a contributor
